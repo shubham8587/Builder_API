@@ -1,0 +1,98 @@
+2026-03-01 20:12:30.792 +05:30 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-01 20:12:31.486 +05:30 [INF] Now listening on: https://localhost:7165
+2026-03-01 20:12:31.490 +05:30 [INF] Now listening on: http://localhost:5197
+2026-03-01 20:12:31.586 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-01 20:12:31.591 +05:30 [INF] Hosting environment: Development
+2026-03-01 20:12:31.593 +05:30 [INF] Content root path: D:\office Project\TableAPI
+2026-03-01 20:12:34.722 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/ - null null
+2026-03-01 20:12:35.014 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-01 20:12:35.060 +05:30 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller TableAPI.Controllers.HomeController (TableAPI).
+2026-03-01 20:12:35.098 +05:30 [INF] Executing ViewResult, running view Index.
+2026-03-01 20:12:35.456 +05:30 [INF] Executed ViewResult - view Index executed in 373.9612ms.
+2026-03-01 20:12:35.462 +05:30 [INF] Executed action TableAPI.Controllers.HomeController.Index (TableAPI) in 394.333ms
+2026-03-01 20:12:35.465 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-01 20:12:35.473 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/TableAPI.styles.css?v=Hgd4wcPwmJIb-81mJjkQsMzuRYlw3yxNtKSRFDhcN2U - null null
+2026-03-01 20:12:35.475 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-03-01 20:12:35.474 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-03-01 20:12:35.473 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-01 20:12:35.473 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-03-01 20:12:35.474 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-03-01 20:12:35.509 +05:30 [INF] The file /lib/bootstrap/dist/css/bootstrap.min.css was not modified
+2026-03-01 20:12:35.512 +05:30 [INF] The file /css/site.css was not modified
+2026-03-01 20:12:35.520 +05:30 [INF] The file /js/site.js was not modified
+2026-03-01 20:12:35.525 +05:30 [INF] The file /lib/bootstrap/dist/js/bootstrap.bundle.min.js was not modified
+2026-03-01 20:12:35.506 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/ - 200 null text/html; charset=utf-8 798.1878ms
+2026-03-01 20:12:35.509 +05:30 [INF] The file /TableAPI.styles.css was not modified
+2026-03-01 20:12:35.490 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/lib/jquery/dist/jquery.min.js - null null
+2026-03-01 20:12:35.530 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/lib/bootstrap/dist/css/bootstrap.min.css - 304 null text/css 55.5156ms
+2026-03-01 20:12:35.531 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 57.7387ms
+2026-03-01 20:12:35.531 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 304 null text/css 57.0938ms
+2026-03-01 20:12:35.533 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 304 null text/javascript 60.1601ms
+2026-03-01 20:12:35.535 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 304 null text/javascript 61.605ms
+2026-03-01 20:12:35.541 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/TableAPI.styles.css?v=Hgd4wcPwmJIb-81mJjkQsMzuRYlw3yxNtKSRFDhcN2U - 304 null text/css 68.3993ms
+2026-03-01 20:12:35.551 +05:30 [INF] The file /lib/jquery/dist/jquery.min.js was not modified
+2026-03-01 20:12:35.590 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_vs/browserLink - null null
+2026-03-01 20:12:35.630 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/lib/jquery/dist/jquery.min.js - 304 null text/javascript 141.6718ms
+2026-03-01 20:12:35.726 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_vs/browserLink - 200 null text/javascript; charset=UTF-8 135.9124ms
+2026-03-01 20:12:35.852 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-03-01 20:12:36.059 +05:30 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\office Project\TableAPI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-03-01 20:12:36.068 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 216.5211ms
+2026-03-01 20:12:39.662 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/dbdesigner/tables - null null
+2026-03-01 20:12:39.737 +05:30 [INF] CORS policy execution successful.
+2026-03-01 20:12:39.814 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.DbDesignerController.Tables (TableAPI)'
+2026-03-01 20:12:39.946 +05:30 [INF] Route matched with {action = "Tables", controller = "DbDesigner"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Tables() on controller TableAPI.Controllers.DbDesignerController (TableAPI).
+2026-03-01 20:12:43.682 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], TableAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-01 20:12:43.753 +05:30 [INF] Executed action TableAPI.Controllers.DbDesignerController.Tables (TableAPI) in 3757.5391ms
+2026-03-01 20:12:43.760 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.DbDesignerController.Tables (TableAPI)'
+2026-03-01 20:12:43.760 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/dbdesigner/tables - null null
+2026-03-01 20:12:43.767 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/dbdesigner/tables - 200 null application/json; charset=utf-8 4105.2876ms
+2026-03-01 20:12:43.781 +05:30 [INF] CORS policy execution successful.
+2026-03-01 20:12:43.803 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.DbDesignerController.Tables (TableAPI)'
+2026-03-01 20:12:43.849 +05:30 [INF] Route matched with {action = "Tables", controller = "DbDesigner"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Tables() on controller TableAPI.Controllers.DbDesignerController (TableAPI).
+2026-03-01 20:12:43.865 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], TableAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-01 20:12:43.869 +05:30 [INF] Executed action TableAPI.Controllers.DbDesignerController.Tables (TableAPI) in 13.2339ms
+2026-03-01 20:12:43.873 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.DbDesignerController.Tables (TableAPI)'
+2026-03-01 20:12:43.875 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/dbdesigner/tables - 200 null application/json; charset=utf-8 116.1081ms
+2026-03-01 20:12:51.403 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/dbdesigner/columns/products - null null
+2026-03-01 20:12:51.413 +05:30 [INF] CORS policy execution successful.
+2026-03-01 20:12:51.415 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.DbDesignerController.Columns (TableAPI)'
+2026-03-01 20:12:51.426 +05:30 [INF] Route matched with {action = "Columns", controller = "DbDesigner"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Columns(System.String) on controller TableAPI.Controllers.DbDesignerController (TableAPI).
+2026-03-01 20:12:51.585 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[<>f__AnonymousType3`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], TableAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-01 20:12:51.592 +05:30 [INF] Executed action TableAPI.Controllers.DbDesignerController.Columns (TableAPI) in 161.5397ms
+2026-03-01 20:12:51.595 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.DbDesignerController.Columns (TableAPI)'
+2026-03-01 20:12:51.598 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/dbdesigner/columns/products - 200 null application/json; charset=utf-8 195.5743ms
+2026-03-01 20:13:07.385 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/dbdesigner/columns/suppliers - null null
+2026-03-01 20:13:07.391 +05:30 [INF] CORS policy execution successful.
+2026-03-01 20:13:07.393 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.DbDesignerController.Columns (TableAPI)'
+2026-03-01 20:13:07.396 +05:30 [INF] Route matched with {action = "Columns", controller = "DbDesigner"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Columns(System.String) on controller TableAPI.Controllers.DbDesignerController (TableAPI).
+2026-03-01 20:13:07.408 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[<>f__AnonymousType3`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], TableAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-01 20:13:07.411 +05:30 [INF] Executed action TableAPI.Controllers.DbDesignerController.Columns (TableAPI) in 10.7887ms
+2026-03-01 20:13:07.415 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.DbDesignerController.Columns (TableAPI)'
+2026-03-01 20:13:07.418 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/dbdesigner/columns/suppliers - 200 null application/json; charset=utf-8 33.4027ms
+2026-03-01 20:14:27.772 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/dbdesigner/create-function - null null
+2026-03-01 20:14:27.810 +05:30 [INF] CORS policy execution successful.
+2026-03-01 20:14:27.816 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/dbdesigner/create-function - 204 null null 44.0709ms
+2026-03-01 20:14:27.821 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/dbdesigner/create-function - application/json 501
+2026-03-01 20:14:27.832 +05:30 [INF] CORS policy execution successful.
+2026-03-01 20:14:27.835 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.DbDesignerController.CreateFunction (TableAPI)'
+2026-03-01 20:14:27.843 +05:30 [INF] Route matched with {action = "CreateFunction", controller = "DbDesigner"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CreateFunction(TableAPI.Models.FunctionBuilderRequest) on controller TableAPI.Controllers.DbDesignerController (TableAPI).
+2026-03-01 20:14:32.363 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-01 20:14:32.378 +05:30 [INF] Executed action TableAPI.Controllers.DbDesignerController.CreateFunction (TableAPI) in 4529.7641ms
+2026-03-01 20:14:32.383 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.DbDesignerController.CreateFunction (TableAPI)'
+2026-03-01 20:14:32.386 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7165/api/dbdesigner/create-function - 200 null application/json; charset=utf-8 4564.6616ms
+2026-03-01 20:17:13.326 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/product/all - null null
+2026-03-01 20:17:13.359 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/product/all - null null
+2026-03-01 20:17:13.365 +05:30 [INF] CORS policy execution successful.
+2026-03-01 20:17:13.368 +05:30 [INF] CORS policy execution successful.
+2026-03-01 20:17:13.372 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.ProductController.GetAllProducts (TableAPI)'
+2026-03-01 20:17:13.372 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.ProductController.GetAllProducts (TableAPI)'
+2026-03-01 20:17:13.381 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAllProducts() on controller TableAPI.Controllers.ProductController (TableAPI).
+2026-03-01 20:17:13.381 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAllProducts() on controller TableAPI.Controllers.ProductController (TableAPI).
+2026-03-01 20:17:14.168 +05:30 [INF] Executing OkObjectResult, writing value of type 'TableAPI.Common.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-01 20:17:14.168 +05:30 [INF] Executing OkObjectResult, writing value of type 'TableAPI.Common.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-01 20:17:14.279 +05:30 [INF] Executed action TableAPI.Controllers.ProductController.GetAllProducts (TableAPI) in 893.4162ms
+2026-03-01 20:17:14.281 +05:30 [INF] Executed action TableAPI.Controllers.ProductController.GetAllProducts (TableAPI) in 892.9206ms
+2026-03-01 20:17:14.282 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.ProductController.GetAllProducts (TableAPI)'
+2026-03-01 20:17:14.286 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.ProductController.GetAllProducts (TableAPI)'
+2026-03-01 20:17:14.289 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/product/all - 200 null application/json; charset=utf-8 930.0911ms
+2026-03-01 20:17:14.290 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/product/all - 499 null application/json; charset=utf-8 974.3395ms

@@ -1,0 +1,44 @@
+2026-03-13 21:52:02.789 +05:30 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-13 21:52:03.637 +05:30 [INF] Now listening on: https://localhost:7165
+2026-03-13 21:52:03.641 +05:30 [INF] Now listening on: http://localhost:5197
+2026-03-13 21:52:04.279 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-13 21:52:04.282 +05:30 [INF] Hosting environment: Development
+2026-03-13 21:52:04.284 +05:30 [INF] Content root path: D:\office Project\TableAPI
+2026-03-13 21:52:09.339 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-03-13 21:52:09.339 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-13 21:52:09.339 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/ - null null
+2026-03-13 21:52:09.395 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 303.666ms
+2026-03-13 21:52:09.617 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-13 21:52:09.663 +05:30 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller TableAPI.Controllers.HomeController (TableAPI).
+2026-03-13 21:52:09.688 +05:30 [INF] Executing ViewResult, running view Index.
+2026-03-13 21:52:09.966 +05:30 [INF] Executed ViewResult - view Index executed in 283.5601ms.
+2026-03-13 21:52:09.977 +05:30 [INF] Executed action TableAPI.Controllers.HomeController.Index (TableAPI) in 309.3247ms
+2026-03-13 21:52:09.998 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-13 21:52:09.978 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-03-13 21:52:09.979 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-03-13 21:52:09.979 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-03-13 21:52:09.978 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/TableAPI.styles.css?v=Hgd4wcPwmJIb-81mJjkQsMzuRYlw3yxNtKSRFDhcN2U - null null
+2026-03-13 21:52:10.006 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-13 21:52:09.978 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/lib/jquery/dist/jquery.min.js - null null
+2026-03-13 21:52:09.978 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2026-03-13 21:52:10.020 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 21.3274ms
+2026-03-13 21:52:10.027 +05:30 [INF] The file /lib/bootstrap/dist/css/bootstrap.min.css was not modified
+2026-03-13 21:52:10.029 +05:30 [INF] The file /lib/bootstrap/dist/js/bootstrap.bundle.min.js was not modified
+2026-03-13 21:52:10.034 +05:30 [INF] The file /js/site.js was not modified
+2026-03-13 21:52:10.039 +05:30 [INF] The file /TableAPI.styles.css was not modified
+2026-03-13 21:52:10.047 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/ - 200 null text/html; charset=utf-8 1475.9758ms
+2026-03-13 21:52:10.048 +05:30 [INF] The file /lib/jquery/dist/jquery.min.js was not modified
+2026-03-13 21:52:10.053 +05:30 [INF] The file /css/site.css was not modified
+2026-03-13 21:52:10.061 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/lib/bootstrap/dist/css/bootstrap.min.css - 304 null text/css 83.9404ms
+2026-03-13 21:52:10.063 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 304 null text/javascript 84.4973ms
+2026-03-13 21:52:10.065 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 304 null text/javascript 86.5443ms
+2026-03-13 21:52:10.067 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/TableAPI.styles.css?v=Hgd4wcPwmJIb-81mJjkQsMzuRYlw3yxNtKSRFDhcN2U - 304 null text/css 89.4334ms
+2026-03-13 21:52:10.076 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/lib/jquery/dist/jquery.min.js - 304 null text/javascript 98.558ms
+2026-03-13 21:52:10.066 +05:30 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\office Project\TableAPI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-03-13 21:52:10.078 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_vs/browserLink - null null
+2026-03-13 21:52:10.079 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 304 null text/css 101.197ms
+2026-03-13 21:52:10.161 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 877.2073ms
+2026-03-13 21:52:10.386 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_vs/browserLink - 200 null text/javascript; charset=UTF-8 308.1559ms
+2026-03-13 21:52:10.418 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/favicon.ico - null null
+2026-03-13 21:52:10.429 +05:30 [INF] The file /favicon.ico was not modified
+2026-03-13 21:52:10.438 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/favicon.ico - 304 null image/x-icon 21.6048ms

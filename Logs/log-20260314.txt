@@ -1,0 +1,491 @@
+2026-03-14 14:12:57.728 +05:30 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-14 14:12:59.162 +05:30 [INF] Now listening on: https://localhost:7165
+2026-03-14 14:12:59.169 +05:30 [INF] Now listening on: http://localhost:5197
+2026-03-14 14:12:59.499 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-14 14:12:59.505 +05:30 [INF] Hosting environment: Development
+2026-03-14 14:12:59.509 +05:30 [INF] Content root path: D:\office Project\TableAPI
+2026-03-14 14:13:03.622 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/ - null null
+2026-03-14 14:13:04.655 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-14 14:13:04.736 +05:30 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller TableAPI.Controllers.HomeController (TableAPI).
+2026-03-14 14:13:04.776 +05:30 [INF] Executing ViewResult, running view Index.
+2026-03-14 14:13:05.125 +05:30 [INF] Executed ViewResult - view Index executed in 356.5923ms.
+2026-03-14 14:13:05.135 +05:30 [INF] Executed action TableAPI.Controllers.HomeController.Index (TableAPI) in 390.55ms
+2026-03-14 14:13:05.141 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-14 14:13:05.158 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-14 14:13:05.171 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/ - 200 null text/html; charset=utf-8 1681.811ms
+2026-03-14 14:13:05.202 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 44.5698ms
+2026-03-14 14:13:05.330 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_vs/browserLink - null null
+2026-03-14 14:13:05.556 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_vs/browserLink - 200 null text/javascript; charset=UTF-8 228.1736ms
+2026-03-14 14:13:05.807 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-03-14 14:13:06.015 +05:30 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\office Project\TableAPI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-03-14 14:13:06.036 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 229.5718ms
+2026-03-14 14:24:56.191 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/form/create - null null
+2026-03-14 14:24:56.922 +05:30 [INF] CORS policy execution successful.
+2026-03-14 14:24:56.946 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/form/create - 204 null null 769.1615ms
+2026-03-14 14:24:56.954 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/form/create - application/json 44
+2026-03-14 14:24:56.981 +05:30 [INF] CORS policy execution successful.
+2026-03-14 14:24:57.027 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 14:24:57.192 +05:30 [INF] Route matched with {action = "CreateForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateForm(TableAPI.Models.FormModel) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 14:25:21.457 +05:30 [INF] CreateForm API called. FormName: User Details
+2026-03-14 14:25:26.565 +05:30 [INF] Form created successfully with Id: 1
+2026-03-14 14:25:29.354 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-14 14:25:29.516 +05:30 [INF] Executed action TableAPI.Controllers.FormController.CreateForm (TableAPI) in 32317.6232ms
+2026-03-14 14:25:29.521 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 14:25:29.524 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7165/api/form/create - 499 null application/json; charset=utf-8 32570.6069ms
+2026-03-14 14:28:25.230 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/form/create - null null
+2026-03-14 14:28:25.366 +05:30 [INF] CORS policy execution successful.
+2026-03-14 14:28:25.375 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/form/create - 204 null null 157.3897ms
+2026-03-14 14:28:25.380 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/form/create - application/json 44
+2026-03-14 14:28:25.395 +05:30 [INF] CORS policy execution successful.
+2026-03-14 14:28:25.404 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 14:28:25.421 +05:30 [INF] Route matched with {action = "CreateForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateForm(TableAPI.Models.FormModel) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 14:31:28.479 +05:30 [INF] CreateForm API called. FormName: User Details
+2026-03-14 14:31:28.909 +05:30 [INF] Form created successfully with Id: 2
+2026-03-14 14:31:28.918 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-14 14:31:28.929 +05:30 [INF] Executed action TableAPI.Controllers.FormController.CreateForm (TableAPI) in 183503.7182ms
+2026-03-14 14:31:28.933 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 14:31:28.936 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7165/api/form/create - 200 null application/json; charset=utf-8 183555.961ms
+2026-03-14 14:31:28.977 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/form/save-layout - null null
+2026-03-14 14:31:28.985 +05:30 [INF] CORS policy execution successful.
+2026-03-14 14:31:28.986 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/form/save-layout - 204 null null 9.6602ms
+2026-03-14 14:31:28.990 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/form/save-layout - application/json 602
+2026-03-14 14:31:29.001 +05:30 [INF] CORS policy execution successful.
+2026-03-14 14:31:29.004 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.SaveLayout (TableAPI)'
+2026-03-14 14:31:29.113 +05:30 [INF] Route matched with {action = "SaveLayout", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SaveLayout(TableAPI.Models.FormLayoutRequest) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 14:31:37.744 +05:30 [INF] Saving layout for FormId: 2
+2026-03-14 14:32:04.206 +05:30 [ERR] Error saving layout for FormId: 2
+Npgsql.PostgresException (0x80004005): 42804: column "options" is of type jsonb but expression is of type text
+
+POSITION: 403
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at DbExecutor.ExecuteNonQueryAsync(String query, CommandType type, List`1 parameters) in D:\office Project\TableAPI\DAL\DbExecutor.cs:line 70
+   at TableAPI.DAL.FormDAL.SaveFormLayout(FormLayoutRequest request) in D:\office Project\TableAPI\DAL\FormDAL.cs:line 83
+   at TableAPI.BAL.FormBAL.SaveFormLayout(FormLayoutRequest request) in D:\office Project\TableAPI\BAL\FormBAL.cs:line 32
+   at TableAPI.Controllers.FormController.SaveLayout(FormLayoutRequest request) in D:\office Project\TableAPI\Controllers\FormController.cs:line 70
+  Exception data:
+    Severity: ERROR
+    SqlState: 42804
+    MessageText: column "options" is of type jsonb but expression is of type text
+    Hint: You will need to rewrite or cast the expression.
+    Position: 403
+    File: parse_target.c
+    Line: 596
+    Routine: transformAssignedExpr
+2026-03-14 14:32:04.377 +05:30 [INF] Executing ObjectResult, writing value of type '<>f__AnonymousType2`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-14 14:32:04.399 +05:30 [INF] Executed action TableAPI.Controllers.FormController.SaveLayout (TableAPI) in 35281.3535ms
+2026-03-14 14:32:04.402 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.SaveLayout (TableAPI)'
+2026-03-14 14:32:04.404 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7165/api/form/save-layout - 500 null application/json; charset=utf-8 35414.6888ms
+2026-03-14 14:34:56.168 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/form/create - null null
+2026-03-14 14:34:56.290 +05:30 [INF] CORS policy execution successful.
+2026-03-14 14:34:56.313 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/form/create - 204 null null 195.7077ms
+2026-03-14 14:34:56.316 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/form/create - application/json 44
+2026-03-14 14:34:56.334 +05:30 [INF] CORS policy execution successful.
+2026-03-14 14:34:56.343 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 14:34:56.379 +05:30 [INF] Route matched with {action = "CreateForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateForm(TableAPI.Models.FormModel) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 14:35:01.875 +05:30 [INF] CreateForm API called. FormName: User Details
+2026-03-14 14:35:03.479 +05:30 [INF] Form created successfully with Id: 3
+2026-03-14 14:35:04.783 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-14 14:35:04.791 +05:30 [INF] Executed action TableAPI.Controllers.FormController.CreateForm (TableAPI) in 8405.3349ms
+2026-03-14 14:35:04.795 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 14:35:04.798 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7165/api/form/create - 200 null application/json; charset=utf-8 8482.8617ms
+2026-03-14 14:35:04.808 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/form/save-layout - null null
+2026-03-14 14:35:04.879 +05:30 [INF] CORS policy execution successful.
+2026-03-14 14:35:04.882 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/form/save-layout - 204 null null 73.5214ms
+2026-03-14 14:35:04.886 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/form/save-layout - application/json 602
+2026-03-14 14:35:04.905 +05:30 [INF] CORS policy execution successful.
+2026-03-14 14:35:04.908 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.SaveLayout (TableAPI)'
+2026-03-14 14:35:04.911 +05:30 [INF] Route matched with {action = "SaveLayout", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SaveLayout(TableAPI.Models.FormLayoutRequest) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 14:35:50.143 +05:30 [INF] Saving layout for FormId: 3
+2026-03-14 14:38:18.085 +05:30 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-14 14:38:18.523 +05:30 [INF] Now listening on: https://localhost:7165
+2026-03-14 14:38:18.527 +05:30 [INF] Now listening on: http://localhost:5197
+2026-03-14 14:38:18.680 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-14 14:38:18.682 +05:30 [INF] Hosting environment: Development
+2026-03-14 14:38:18.684 +05:30 [INF] Content root path: D:\office Project\TableAPI
+2026-03-14 14:38:21.015 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/ - null null
+2026-03-14 14:38:21.199 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-14 14:38:21.247 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 45.8909ms
+2026-03-14 14:38:21.325 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-14 14:38:21.374 +05:30 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller TableAPI.Controllers.HomeController (TableAPI).
+2026-03-14 14:38:21.406 +05:30 [INF] Executing ViewResult, running view Index.
+2026-03-14 14:38:21.604 +05:30 [INF] Executed ViewResult - view Index executed in 206.6439ms.
+2026-03-14 14:38:21.623 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-14 14:38:21.624 +05:30 [INF] Executed action TableAPI.Controllers.HomeController.Index (TableAPI) in 244.3277ms
+2026-03-14 14:38:21.635 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 12.0211ms
+2026-03-14 14:38:21.636 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-14 14:38:21.651 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/ - 200 null text/html; charset=utf-8 657.3522ms
+2026-03-14 14:38:21.717 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_vs/browserLink - null null
+2026-03-14 14:38:21.813 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_vs/browserLink - 200 null text/javascript; charset=UTF-8 96.5037ms
+2026-03-14 14:38:21.992 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-03-14 14:38:22.041 +05:30 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\office Project\TableAPI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-03-14 14:38:22.056 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 63.6526ms
+2026-03-14 14:38:27.349 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/form/create - null null
+2026-03-14 14:38:27.360 +05:30 [INF] CORS policy execution successful.
+2026-03-14 14:38:27.364 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/form/create - 204 null null 15.1127ms
+2026-03-14 14:38:27.366 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/form/create - application/json 44
+2026-03-14 14:38:27.384 +05:30 [INF] CORS policy execution successful.
+2026-03-14 14:38:27.391 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 14:38:27.410 +05:30 [INF] Route matched with {action = "CreateForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateForm(TableAPI.Models.FormModel) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 14:38:29.980 +05:30 [INF] CreateForm API called. FormName: User Details
+2026-03-14 14:38:32.490 +05:30 [INF] Form created successfully with Id: 4
+2026-03-14 14:38:34.916 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-14 14:38:34.926 +05:30 [INF] Executed action TableAPI.Controllers.FormController.CreateForm (TableAPI) in 7510.8227ms
+2026-03-14 14:38:34.930 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 14:38:34.933 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7165/api/form/create - 200 null application/json; charset=utf-8 7567.0282ms
+2026-03-14 14:38:34.940 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/form/save-layout - null null
+2026-03-14 14:38:34.946 +05:30 [INF] CORS policy execution successful.
+2026-03-14 14:38:34.950 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/form/save-layout - 204 null null 9.6169ms
+2026-03-14 14:38:34.953 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/form/save-layout - application/json 602
+2026-03-14 14:38:34.965 +05:30 [INF] CORS policy execution successful.
+2026-03-14 14:38:34.969 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.SaveLayout (TableAPI)'
+2026-03-14 14:38:34.976 +05:30 [INF] Route matched with {action = "SaveLayout", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SaveLayout(TableAPI.Models.FormLayoutRequest) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 14:38:37.558 +05:30 [INF] Saving layout for FormId: 4
+2026-03-14 14:39:08.925 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-14 14:39:09.025 +05:30 [INF] Executed action TableAPI.Controllers.FormController.SaveLayout (TableAPI) in 34043.0255ms
+2026-03-14 14:39:09.028 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.SaveLayout (TableAPI)'
+2026-03-14 14:39:09.032 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7165/api/form/save-layout - 200 null application/json; charset=utf-8 34078.8483ms
+2026-03-14 16:06:12.075 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/form/create - null null
+2026-03-14 16:06:12.143 +05:30 [INF] CORS policy execution successful.
+2026-03-14 16:06:12.165 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/form/create - 204 null null 101.4433ms
+2026-03-14 16:06:12.167 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/form/create - application/json 45
+2026-03-14 16:06:12.187 +05:30 [INF] CORS policy execution successful.
+2026-03-14 16:06:12.210 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 16:06:12.244 +05:30 [INF] Route matched with {action = "CreateForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateForm(TableAPI.Models.FormModel) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 16:06:16.743 +05:30 [INF] CreateForm API called. FormName: Register Form
+2026-03-14 16:06:17.533 +05:30 [INF] Form created successfully with Id: 5
+2026-03-14 16:06:17.543 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-14 16:06:17.556 +05:30 [INF] Executed action TableAPI.Controllers.FormController.CreateForm (TableAPI) in 5292.7765ms
+2026-03-14 16:06:17.603 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 16:06:17.607 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7165/api/form/create - 200 null application/json; charset=utf-8 5441.0059ms
+2026-03-14 16:06:17.620 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/form/save-layout - null null
+2026-03-14 16:06:17.629 +05:30 [INF] CORS policy execution successful.
+2026-03-14 16:06:17.632 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/form/save-layout - 204 null null 12.3797ms
+2026-03-14 16:06:17.635 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/form/save-layout - application/json 2014
+2026-03-14 16:06:17.645 +05:30 [INF] CORS policy execution successful.
+2026-03-14 16:06:17.648 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.SaveLayout (TableAPI)'
+2026-03-14 16:06:17.652 +05:30 [INF] Route matched with {action = "SaveLayout", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SaveLayout(TableAPI.Models.FormLayoutRequest) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 16:06:17.769 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-03-14 16:06:17.957 +05:30 [INF] Executed action TableAPI.Controllers.FormController.SaveLayout (TableAPI) in 301.1364ms
+2026-03-14 16:06:17.962 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.SaveLayout (TableAPI)'
+2026-03-14 16:06:17.966 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7165/api/form/save-layout - 400 null application/problem+json; charset=utf-8 331.1049ms
+2026-03-14 16:06:23.576 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/form/create - null null
+2026-03-14 16:06:23.583 +05:30 [INF] CORS policy execution successful.
+2026-03-14 16:06:23.587 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/form/create - 204 null null 9.5129ms
+2026-03-14 16:06:23.589 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/form/create - application/json 45
+2026-03-14 16:06:23.600 +05:30 [INF] CORS policy execution successful.
+2026-03-14 16:06:23.602 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 16:06:23.605 +05:30 [INF] Route matched with {action = "CreateForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateForm(TableAPI.Models.FormModel) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 16:06:26.802 +05:30 [INF] CreateForm API called. FormName: Register Form
+2026-03-14 16:06:45.422 +05:30 [INF] Form created successfully with Id: 6
+2026-03-14 16:06:46.817 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-14 16:06:46.949 +05:30 [INF] Executed action TableAPI.Controllers.FormController.CreateForm (TableAPI) in 23340.1414ms
+2026-03-14 16:06:46.953 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 16:06:46.956 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7165/api/form/create - 200 null application/json; charset=utf-8 23367.2673ms
+2026-03-14 16:06:46.960 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/form/save-layout - null null
+2026-03-14 16:06:47.002 +05:30 [INF] CORS policy execution successful.
+2026-03-14 16:06:47.004 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/form/save-layout - 204 null null 44.1815ms
+2026-03-14 16:06:47.007 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/form/save-layout - application/json 2014
+2026-03-14 16:06:47.019 +05:30 [INF] CORS policy execution successful.
+2026-03-14 16:06:47.021 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.SaveLayout (TableAPI)'
+2026-03-14 16:06:47.023 +05:30 [INF] Route matched with {action = "SaveLayout", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SaveLayout(TableAPI.Models.FormLayoutRequest) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 16:06:47.030 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-03-14 16:06:47.034 +05:30 [INF] Executed action TableAPI.Controllers.FormController.SaveLayout (TableAPI) in 6.8973ms
+2026-03-14 16:06:47.038 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.SaveLayout (TableAPI)'
+2026-03-14 16:06:47.040 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7165/api/form/save-layout - 400 null application/problem+json; charset=utf-8 32.8607ms
+2026-03-14 16:10:20.519 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/form/create - null null
+2026-03-14 16:10:20.650 +05:30 [INF] CORS policy execution successful.
+2026-03-14 16:10:20.655 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/form/create - 204 null null 140.1087ms
+2026-03-14 16:10:20.658 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/form/create - application/json 45
+2026-03-14 16:10:20.709 +05:30 [INF] CORS policy execution successful.
+2026-03-14 16:10:20.716 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 16:10:20.738 +05:30 [INF] Route matched with {action = "CreateForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateForm(TableAPI.Models.FormModel) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 16:10:24.550 +05:30 [INF] CreateForm API called. FormName: Register Form
+2026-03-14 16:10:25.772 +05:30 [INF] Form created successfully with Id: 7
+2026-03-14 16:10:27.527 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-14 16:10:27.542 +05:30 [INF] Executed action TableAPI.Controllers.FormController.CreateForm (TableAPI) in 6798.1991ms
+2026-03-14 16:10:27.546 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 16:10:27.550 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7165/api/form/create - 200 null application/json; charset=utf-8 6892.0741ms
+2026-03-14 16:10:27.559 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/form/save-layout - null null
+2026-03-14 16:10:27.596 +05:30 [INF] CORS policy execution successful.
+2026-03-14 16:10:27.612 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/form/save-layout - 204 null null 51.457ms
+2026-03-14 16:10:27.703 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/form/save-layout - application/json 2294
+2026-03-14 16:10:27.722 +05:30 [INF] CORS policy execution successful.
+2026-03-14 16:10:27.725 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.SaveLayout (TableAPI)'
+2026-03-14 16:10:27.727 +05:30 [INF] Route matched with {action = "SaveLayout", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SaveLayout(TableAPI.Models.FormLayoutRequest) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 16:10:31.171 +05:30 [INF] Saving layout for FormId: 7
+2026-03-14 16:11:02.896 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-14 16:11:02.900 +05:30 [INF] Executed action TableAPI.Controllers.FormController.SaveLayout (TableAPI) in 35168.3662ms
+2026-03-14 16:11:02.904 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.SaveLayout (TableAPI)'
+2026-03-14 16:11:02.907 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7165/api/form/save-layout - 200 null application/json; charset=utf-8 35204.3307ms
+2026-03-14 16:12:55.760 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/form/7 - null null
+2026-03-14 16:12:55.797 +05:30 [INF] CORS policy execution successful.
+2026-03-14 16:12:55.805 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 16:12:55.958 +05:30 [INF] Route matched with {action = "GetForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(Int32) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 16:13:06.342 +05:30 [INF] GetForm API called for FormId: 7
+2026-03-14 16:13:16.308 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/form/7 - null null
+2026-03-14 16:13:16.366 +05:30 [INF] CORS policy execution successful.
+2026-03-14 16:13:16.897 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 16:13:16.918 +05:30 [INF] Route matched with {action = "GetForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(Int32) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 16:13:20.271 +05:30 [INF] GetForm API called for FormId: 7
+2026-03-14 16:13:39.048 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[TableAPI.Models.FormDetailResponse, TableAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-14 16:14:00.512 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[TableAPI.Models.FormDetailResponse, TableAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-14 16:14:00.549 +05:30 [INF] Executed action TableAPI.Controllers.FormController.GetForm (TableAPI) in 64586.5468ms
+2026-03-14 16:14:00.549 +05:30 [INF] Executed action TableAPI.Controllers.FormController.GetForm (TableAPI) in 43579.1791ms
+2026-03-14 16:14:00.553 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 16:14:00.557 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 16:14:00.560 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/form/7 - 200 null application/json; charset=utf-8 64844.1332ms
+2026-03-14 16:14:00.562 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/form/7 - 200 null application/json; charset=utf-8 44256.9708ms
+2026-03-14 18:16:17.355 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/form/create - null null
+2026-03-14 18:16:17.501 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:16:17.518 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/form/create - 204 null null 175.9839ms
+2026-03-14 18:16:17.520 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/form/create - application/json 45
+2026-03-14 18:16:17.574 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:16:17.587 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 18:16:17.613 +05:30 [INF] Route matched with {action = "CreateForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateForm(TableAPI.Models.FormModel) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 18:16:22.305 +05:30 [INF] CreateForm API called. FormName: Register Form
+2026-03-14 18:16:23.548 +05:30 [INF] Form created successfully with Id: 8
+2026-03-14 18:16:24.296 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-14 18:16:24.314 +05:30 [INF] Executed action TableAPI.Controllers.FormController.CreateForm (TableAPI) in 6694.8102ms
+2026-03-14 18:16:24.318 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 18:16:24.322 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7165/api/form/create - 200 null application/json; charset=utf-8 6802.522ms
+2026-03-14 18:16:24.354 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/form/save-layout - null null
+2026-03-14 18:16:24.400 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:16:24.414 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/form/save-layout - 204 null null 60.5997ms
+2026-03-14 18:16:24.420 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/form/save-layout - application/json 2294
+2026-03-14 18:16:24.432 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:16:24.434 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.SaveLayout (TableAPI)'
+2026-03-14 18:16:24.437 +05:30 [INF] Route matched with {action = "SaveLayout", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SaveLayout(TableAPI.Models.FormLayoutRequest) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 18:16:26.454 +05:30 [INF] Saving layout for FormId: 8
+2026-03-14 18:17:26.503 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-14 18:17:26.508 +05:30 [INF] Executed action TableAPI.Controllers.FormController.SaveLayout (TableAPI) in 62066.2125ms
+2026-03-14 18:17:26.512 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.SaveLayout (TableAPI)'
+2026-03-14 18:17:26.522 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7165/api/form/save-layout - 200 null application/json; charset=utf-8 62102.6263ms
+2026-03-14 18:18:50.151 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/form/8 - null null
+2026-03-14 18:18:50.177 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:18:50.188 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:18:50.199 +05:30 [INF] Route matched with {action = "GetForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(Int32) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 18:18:53.581 +05:30 [INF] GetForm API called for FormId: 8
+2026-03-14 18:18:53.783 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[TableAPI.Models.FormDetailResponse, TableAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-14 18:18:53.789 +05:30 [INF] Executed action TableAPI.Controllers.FormController.GetForm (TableAPI) in 3586.5402ms
+2026-03-14 18:18:53.792 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/form/8 - null null
+2026-03-14 18:18:53.794 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:18:53.816 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/form/8 - 200 null application/json; charset=utf-8 3660.3443ms
+2026-03-14 18:18:53.816 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:18:53.825 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:18:53.828 +05:30 [INF] Route matched with {action = "GetForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(Int32) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 18:18:56.525 +05:30 [INF] GetForm API called for FormId: 8
+2026-03-14 18:18:56.630 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[TableAPI.Models.FormDetailResponse, TableAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-14 18:18:56.634 +05:30 [INF] Executed action TableAPI.Controllers.FormController.GetForm (TableAPI) in 2801.4251ms
+2026-03-14 18:18:56.637 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:18:56.639 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/form/8 - 200 null application/json; charset=utf-8 2848.1005ms
+2026-03-14 18:28:39.596 +05:30 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-14 18:28:40.080 +05:30 [INF] Now listening on: https://localhost:7165
+2026-03-14 18:28:40.083 +05:30 [INF] Now listening on: http://localhost:5197
+2026-03-14 18:28:40.191 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-14 18:28:40.193 +05:30 [INF] Hosting environment: Development
+2026-03-14 18:28:40.196 +05:30 [INF] Content root path: D:\office Project\TableAPI
+2026-03-14 18:28:42.566 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/ - null null
+2026-03-14 18:28:42.905 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-14 18:28:42.947 +05:30 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller TableAPI.Controllers.HomeController (TableAPI).
+2026-03-14 18:28:43.014 +05:30 [INF] Executing ViewResult, running view Index.
+2026-03-14 18:28:43.222 +05:30 [INF] Executed ViewResult - view Index executed in 252.551ms.
+2026-03-14 18:28:43.246 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-14 18:28:43.258 +05:30 [INF] Executed action TableAPI.Controllers.HomeController.Index (TableAPI) in 305.7506ms
+2026-03-14 18:28:43.272 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-14 18:28:43.287 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/ - 200 null text/html; charset=utf-8 740.445ms
+2026-03-14 18:28:43.287 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 40.2897ms
+2026-03-14 18:28:43.347 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_vs/browserLink - null null
+2026-03-14 18:28:43.468 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_vs/browserLink - 200 null text/javascript; charset=UTF-8 122.3123ms
+2026-03-14 18:28:43.618 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-03-14 18:28:43.664 +05:30 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\office Project\TableAPI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-03-14 18:28:43.668 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 50.3293ms
+2026-03-14 18:36:07.756 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/form/create - null null
+2026-03-14 18:36:07.949 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:36:07.959 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/form/create - 204 null null 209.8923ms
+2026-03-14 18:36:07.965 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/form/create - application/json 45
+2026-03-14 18:36:07.986 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:36:08.013 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 18:36:08.142 +05:30 [INF] Route matched with {action = "CreateForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateForm(TableAPI.Models.FormModel) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 18:36:14.385 +05:30 [INF] CreateForm API called. FormName: Register Form
+2026-03-14 18:36:16.836 +05:30 [INF] Form created successfully with Id: 9
+2026-03-14 18:36:19.436 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-14 18:36:19.606 +05:30 [INF] Executed action TableAPI.Controllers.FormController.CreateForm (TableAPI) in 11457.6805ms
+2026-03-14 18:36:19.611 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.CreateForm (TableAPI)'
+2026-03-14 18:36:19.614 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7165/api/form/create - 200 null application/json; charset=utf-8 11648.663ms
+2026-03-14 18:36:19.622 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7165/api/form/save-layout - null null
+2026-03-14 18:36:19.667 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:36:19.685 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7165/api/form/save-layout - 204 null null 63.8727ms
+2026-03-14 18:36:19.704 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7165/api/form/save-layout - application/json 2294
+2026-03-14 18:36:19.711 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:36:19.715 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.SaveLayout (TableAPI)'
+2026-03-14 18:36:19.721 +05:30 [INF] Route matched with {action = "SaveLayout", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SaveLayout(TableAPI.Models.FormLayoutRequest) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 18:36:24.886 +05:30 [INF] Saving layout for FormId: 9
+2026-03-14 18:37:11.918 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-14 18:37:11.940 +05:30 [INF] Executed action TableAPI.Controllers.FormController.SaveLayout (TableAPI) in 52215.5363ms
+2026-03-14 18:37:11.944 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.SaveLayout (TableAPI)'
+2026-03-14 18:37:11.948 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7165/api/form/save-layout - 200 null application/json; charset=utf-8 52244.1219ms
+2026-03-14 18:40:24.303 +05:30 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-14 18:40:24.739 +05:30 [INF] Now listening on: https://localhost:7165
+2026-03-14 18:40:24.743 +05:30 [INF] Now listening on: http://localhost:5197
+2026-03-14 18:40:24.819 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-14 18:40:24.822 +05:30 [INF] Hosting environment: Development
+2026-03-14 18:40:24.824 +05:30 [INF] Content root path: D:\office Project\TableAPI
+2026-03-14 18:40:29.094 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-14 18:40:29.094 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/ - null null
+2026-03-14 18:40:29.145 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 69.4454ms
+2026-03-14 18:40:29.414 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-14 18:40:29.472 +05:30 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller TableAPI.Controllers.HomeController (TableAPI).
+2026-03-14 18:40:29.514 +05:30 [INF] Executing ViewResult, running view Index.
+2026-03-14 18:40:29.747 +05:30 [INF] Executed ViewResult - view Index executed in 245.7255ms.
+2026-03-14 18:40:29.793 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-14 18:40:29.804 +05:30 [INF] Executed action TableAPI.Controllers.HomeController.Index (TableAPI) in 321.2037ms
+2026-03-14 18:40:29.835 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 47.6645ms
+2026-03-14 18:40:29.870 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-14 18:40:30.000 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_vs/browserLink - null null
+2026-03-14 18:40:30.038 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/ - 200 null text/html; charset=utf-8 964.5532ms
+2026-03-14 18:40:30.484 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_vs/browserLink - 200 null text/javascript; charset=UTF-8 479.7705ms
+2026-03-14 18:40:30.494 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-03-14 18:40:30.597 +05:30 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\office Project\TableAPI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-03-14 18:40:30.611 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 116.9213ms
+2026-03-14 18:41:20.364 +05:30 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-14 18:41:20.693 +05:30 [INF] Now listening on: https://localhost:7165
+2026-03-14 18:41:20.697 +05:30 [INF] Now listening on: http://localhost:5197
+2026-03-14 18:41:20.862 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-14 18:41:20.865 +05:30 [INF] Hosting environment: Development
+2026-03-14 18:41:20.868 +05:30 [INF] Content root path: D:\office Project\TableAPI
+2026-03-14 18:41:23.958 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/ - null null
+2026-03-14 18:41:24.333 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-14 18:41:24.409 +05:30 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller TableAPI.Controllers.HomeController (TableAPI).
+2026-03-14 18:41:24.448 +05:30 [INF] Executing ViewResult, running view Index.
+2026-03-14 18:46:56.887 +05:30 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-14 18:46:57.337 +05:30 [INF] Now listening on: https://localhost:7165
+2026-03-14 18:46:57.341 +05:30 [INF] Now listening on: http://localhost:5197
+2026-03-14 18:46:57.429 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-14 18:46:57.432 +05:30 [INF] Hosting environment: Development
+2026-03-14 18:46:57.434 +05:30 [INF] Content root path: D:\office Project\TableAPI
+2026-03-14 18:47:00.272 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/ - null null
+2026-03-14 18:47:00.475 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-14 18:47:00.512 +05:30 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller TableAPI.Controllers.HomeController (TableAPI).
+2026-03-14 18:47:00.567 +05:30 [INF] Executing ViewResult, running view Index.
+2026-03-14 18:47:00.757 +05:30 [INF] Executed ViewResult - view Index executed in 226.1526ms.
+2026-03-14 18:47:00.758 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/ - null null
+2026-03-14 18:47:00.764 +05:30 [INF] Executed action TableAPI.Controllers.HomeController.Index (TableAPI) in 245.8504ms
+2026-03-14 18:47:00.770 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-14 18:47:00.776 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-14 18:47:00.779 +05:30 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller TableAPI.Controllers.HomeController (TableAPI).
+2026-03-14 18:47:00.782 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/ - 200 null text/html; charset=utf-8 532.9304ms
+2026-03-14 18:47:00.785 +05:30 [INF] Executing ViewResult, running view Index.
+2026-03-14 18:47:00.797 +05:30 [INF] Executed ViewResult - view Index executed in 13.0105ms.
+2026-03-14 18:47:00.800 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-14 18:47:00.802 +05:30 [INF] Executed action TableAPI.Controllers.HomeController.Index (TableAPI) in 18.3603ms
+2026-03-14 18:47:00.820 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-14 18:47:00.823 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/ - 200 null text/html; charset=utf-8 64.9688ms
+2026-03-14 18:47:00.834 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 34.1645ms
+2026-03-14 18:47:00.836 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-14 18:47:00.852 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 17.1679ms
+2026-03-14 18:47:00.911 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_vs/browserLink - null null
+2026-03-14 18:47:00.990 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_vs/browserLink - 200 null text/javascript; charset=UTF-8 80.0749ms
+2026-03-14 18:47:01.156 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-03-14 18:47:01.214 +05:30 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\office Project\TableAPI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-03-14 18:47:01.220 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 64.2744ms
+2026-03-14 18:48:31.257 +05:30 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-14 18:48:31.711 +05:30 [INF] Now listening on: https://localhost:7165
+2026-03-14 18:48:31.714 +05:30 [INF] Now listening on: http://localhost:5197
+2026-03-14 18:48:31.810 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-14 18:48:31.813 +05:30 [INF] Hosting environment: Development
+2026-03-14 18:48:31.816 +05:30 [INF] Content root path: D:\office Project\TableAPI
+2026-03-14 18:48:34.508 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/ - null null
+2026-03-14 18:48:34.944 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-14 18:48:34.950 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-14 18:48:34.982 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 34.4778ms
+2026-03-14 18:48:35.005 +05:30 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller TableAPI.Controllers.HomeController (TableAPI).
+2026-03-14 18:48:35.039 +05:30 [INF] Executing ViewResult, running view Index.
+2026-03-14 18:48:35.426 +05:30 [INF] Executed ViewResult - view Index executed in 363.6137ms.
+2026-03-14 18:48:35.439 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-14 18:48:35.450 +05:30 [INF] Executed action TableAPI.Controllers.HomeController.Index (TableAPI) in 438.1302ms
+2026-03-14 18:48:35.461 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 21.1986ms
+2026-03-14 18:48:35.469 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.HomeController.Index (TableAPI)'
+2026-03-14 18:48:35.487 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/ - 200 null text/html; charset=utf-8 1006.9448ms
+2026-03-14 18:48:35.553 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/_vs/browserLink - null null
+2026-03-14 18:48:36.040 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/_vs/browserLink - 200 null text/javascript; charset=UTF-8 488.9085ms
+2026-03-14 18:48:36.065 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-03-14 18:48:36.217 +05:30 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'D:\office Project\TableAPI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-03-14 18:48:36.305 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7165/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 241.1858ms
+2026-03-14 18:50:20.171 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/form/undefined - null null
+2026-03-14 18:50:20.433 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:50:20.533 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:50:20.716 +05:30 [INF] Route matched with {action = "GetForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(Int32) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 18:50:20.863 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-03-14 18:50:21.009 +05:30 [INF] Executed action TableAPI.Controllers.FormController.GetForm (TableAPI) in 279.3366ms
+2026-03-14 18:50:21.013 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/form/undefined - null null
+2026-03-14 18:50:21.014 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:50:21.020 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:50:21.022 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/form/undefined - 400 null application/problem+json; charset=utf-8 859.1269ms
+2026-03-14 18:50:21.028 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:50:21.035 +05:30 [INF] Route matched with {action = "GetForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(Int32) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 18:50:21.048 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-03-14 18:50:21.053 +05:30 [INF] Executed action TableAPI.Controllers.FormController.GetForm (TableAPI) in 10.7539ms
+2026-03-14 18:50:21.059 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:50:21.062 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/form/undefined - 400 null application/problem+json; charset=utf-8 49.2484ms
+2026-03-14 18:50:25.175 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/form/undefined - null null
+2026-03-14 18:50:25.183 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:50:25.188 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:50:25.190 +05:30 [INF] Route matched with {action = "GetForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(Int32) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 18:50:25.200 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-03-14 18:50:25.204 +05:30 [INF] Executed action TableAPI.Controllers.FormController.GetForm (TableAPI) in 7.2074ms
+2026-03-14 18:50:25.207 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/form/undefined - null null
+2026-03-14 18:50:25.207 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:50:25.214 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:50:25.216 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/form/undefined - 400 null application/problem+json; charset=utf-8 41.544ms
+2026-03-14 18:50:25.219 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:50:25.229 +05:30 [INF] Route matched with {action = "GetForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(Int32) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 18:50:25.236 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-03-14 18:50:25.239 +05:30 [INF] Executed action TableAPI.Controllers.FormController.GetForm (TableAPI) in 4.1214ms
+2026-03-14 18:50:25.243 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:50:25.249 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/form/undefined - 400 null application/problem+json; charset=utf-8 42.2712ms
+2026-03-14 18:51:35.238 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/form/9 - null null
+2026-03-14 18:51:35.267 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:51:35.282 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:51:35.302 +05:30 [INF] Route matched with {action = "GetForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(Int32) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 18:51:55.633 +05:30 [INF] Executing OkObjectResult, writing value of type 'TableAPI.Models.FormDetailResponse'.
+2026-03-14 18:51:55.675 +05:30 [INF] Executed action TableAPI.Controllers.FormController.GetForm (TableAPI) in 20359.3661ms
+2026-03-14 18:51:55.681 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:51:55.685 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/form/9 - 200 null application/json; charset=utf-8 20516.8416ms
+2026-03-14 18:52:09.005 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/form/9 - null null
+2026-03-14 18:52:09.090 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:52:09.113 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:52:09.119 +05:30 [INF] Route matched with {action = "GetForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(Int32) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 18:52:10.769 +05:30 [INF] Executing OkObjectResult, writing value of type 'TableAPI.Models.FormDetailResponse'.
+2026-03-14 18:52:10.773 +05:30 [INF] Executed action TableAPI.Controllers.FormController.GetForm (TableAPI) in 1641.1082ms
+2026-03-14 18:52:10.780 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/form/9 - null null
+2026-03-14 18:52:10.781 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:52:10.789 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:52:10.791 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/form/9 - 200 null application/json; charset=utf-8 1798.1692ms
+2026-03-14 18:52:10.793 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:52:10.815 +05:30 [INF] Route matched with {action = "GetForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(Int32) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 18:52:12.545 +05:30 [INF] Executing OkObjectResult, writing value of type 'TableAPI.Models.FormDetailResponse'.
+2026-03-14 18:52:12.551 +05:30 [INF] Executed action TableAPI.Controllers.FormController.GetForm (TableAPI) in 1729.5794ms
+2026-03-14 18:52:12.554 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:52:12.557 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/form/9 - 200 null application/json; charset=utf-8 1777.9483ms
+2026-03-14 18:54:46.161 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/form/9 - null null
+2026-03-14 18:54:46.186 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:54:46.194 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:54:46.210 +05:30 [INF] Route matched with {action = "GetForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(Int32) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 18:54:48.900 +05:30 [INF] Executing OkObjectResult, writing value of type 'TableAPI.Models.FormDetailResponse'.
+2026-03-14 18:54:48.933 +05:30 [INF] Executed action TableAPI.Controllers.FormController.GetForm (TableAPI) in 2707.0356ms
+2026-03-14 18:54:48.973 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7165/api/form/9 - null null
+2026-03-14 18:54:48.979 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:54:48.985 +05:30 [INF] CORS policy execution successful.
+2026-03-14 18:54:48.989 +05:30 [INF] Executing endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:54:48.991 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/form/9 - 200 null application/json; charset=utf-8 2918.6909ms
+2026-03-14 18:54:48.992 +05:30 [INF] Route matched with {action = "GetForm", controller = "Form"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(Int32) on controller TableAPI.Controllers.FormController (TableAPI).
+2026-03-14 18:54:51.078 +05:30 [INF] Executing OkObjectResult, writing value of type 'TableAPI.Models.FormDetailResponse'.
+2026-03-14 18:54:51.082 +05:30 [INF] Executed action TableAPI.Controllers.FormController.GetForm (TableAPI) in 2081.1445ms
+2026-03-14 18:54:51.085 +05:30 [INF] Executed endpoint 'TableAPI.Controllers.FormController.GetForm (TableAPI)'
+2026-03-14 18:54:51.088 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7165/api/form/9 - 200 null application/json; charset=utf-8 2149.3275ms
